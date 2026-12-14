@@ -19,3 +19,8 @@ export { Nav } from "./components/Nav";
 export type { NavProps, NavLink } from "./components/Nav";
 
 export { revealGifAlt } from "./revealGifAlt";
+
+export { MandalaColorSwatch } from "./components/MandalaColorSwatch";
+export type { MandalaColorSwatchProps } from "./components/MandalaColorSwatch";
+export { MANDALA_COLORS, DEFAULT_MANDALA_COLOR } from "./mandalaColors";
+export type { MandalaColor, MandalaColorId } from "./mandalaColors";
